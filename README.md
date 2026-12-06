@@ -1,3 +1,7 @@
+# Статическая сборка qBittorrent-nox
+
+Скрипты сборки автономного бинарного файла qBittorrent-nox для Linux. Поддерживаемые варианты, параметры и команды перечислены ниже в оригинальной документации. [Точка продолжения](docs/HANDOFF.md).
+
 # qBittorrent-nox Static Builds
 
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/9817ad80d35c480aa9842b53001d55b0)](https://app.codacy.com/gh/userdocs/qbittorrent-nox-static?utm_source=github.com&utm_medium=referral&utm_content=userdocs/qbittorrent-nox-static&utm_campaign=Badge_Grade)

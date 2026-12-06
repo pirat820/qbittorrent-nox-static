@@ -1,5 +1,7 @@
 # qBittorrent-nox Static Builds
 
+> **Назначение и навигация (RU):** скрипты статической сборки автономного бинарного файла `qbittorrent-nox` для Linux (публичный форк, Issues отключены). [Точка продолжения](docs/HANDOFF.md) · [Инструкция ИИ](AGENTS.md) · [Память сборки](MEMORY.md).
+
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/9817ad80d35c480aa9842b53001d55b0)](https://app.codacy.com/gh/userdocs/qbittorrent-nox-static?utm_source=github.com&utm_medium=referral&utm_content=userdocs/qbittorrent-nox-static&utm_campaign=Badge_Grade)
 [![CodeFactor](https://www.codefactor.io/repository/github/userdocs/qbittorrent-nox-static/badge)](https://www.codefactor.io/repository/github/userdocs/qbittorrent-nox-static)
 [![CI](https://github.com/userdocs/qbittorrent-nox-static/actions/workflows/ci-main-reusable-caller.yml/badge.svg)](https://github.com/userdocs/qbittorrent-nox-static/actions/workflows/ci-main-reusable-caller.yml)

@@ -1,8 +1,8 @@
-# Работа со сборочной системой (`qbittorrent-nox-static`)
+# Contributor guidance for qbittorrent-nox-static
 
-> **PUBLIC REPOSITORY / ПУБЛИЧНЫЙ РЕПОЗИТОРИЙ:** код, коммиты, PR и документация видны публично всем пользователям интернета. **GitHub Issues в этом форке отключены** — приватные вопросы по домашним устройствам, путям, роутерам Keenetic и токенам вести исключительно в приватных `pirat820/ai-projects` и `pirat820/qbittorrent-hub`.
+**PUBLIC fork.** Issues are disabled. Keep private paths, configuration, infrastructure details, credentials and personal information out of files, commits and discussions.
 
-- Обязательные инструкции и границы: сохранять совместимость с upstream, английскую пользовательскую документацию в [README.md](README.md) и контекст в [CLAUDE.md](CLAUDE.md), [MEMORY.md](MEMORY.md), [changelog.md](changelog.md) и [docs/HANDOFF.md](docs/HANDOFF.md).
-- Строгий запрет конфиденциальных данных: **НИКОГДА** не публиковать здесь приватные IP, локальные пути (`D:\...`), настройки/конфиги Keenetic, пароли, куки, токены или личные имена устройств.
-- Проверка изменений перед коммитом: проверять bash-скрипты через `bash -n`, `shellcheck` и `shfmt`, указывать ОС, целевую архитектуру, версии зависимостей, тег и SHA-256 бинарника; все документационные правки вести с `[skip ci]`.
-- Публикация тегов, Releases и перезапись `master` без отдельного решения владельца запрещены.
+- Verify the base and head of the relevant PR. Start with [HANDOFF](docs/HANDOFF.md) on that head. If absent, use [README](README.md), [MEMORY](MEMORY.md) and PR history. Follow [CLAUDE](CLAUDE.md) for technical conventions.
+- Preserve upstream compatibility and English user documentation. Keep technical decisions and pending tasks in MEMORY.
+- Use `[skip ci]` for documentation commits. For script changes, check Bash syntax, ShellCheck and shfmt. Record target OS, architecture, dependency versions, tag and binary SHA-256 for builds.
+- Do not push directly to master, run workflows, publish tags or releases, or replace binaries without explicit approval.

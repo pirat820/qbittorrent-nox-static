@@ -29,6 +29,11 @@ This file serves as a persistent context log for AI assistants to understand the
 - **LTO Wrappers**: For LTO, use `gcc-ar`, `gcc-nm`, and `gcc-ranlib` to ensure symbol table integrity.
 - **Privacy**: Use `[OWNER]/[REPO]` placeholders in documentation to prevent leaking specific paths.
 
+## Fork build evidence
+- [Historical CI #38708016878](https://github.com/pirat820/qbittorrent-nox-static/actions/runs/38708016878) built and archived a `mipsel` / libtorrent 2.0 candidate on `83e656d`. Its MIPS matrix disables mold; the general toolchain notes above do not override the matrix.
+- The release job was skipped. No fork release or target-device acceptance was confirmed. See [build, verify and rollback guidance](docs/HANDOFF.md) in the documentation candidate.
+- 2026-12-25: historical CI archive #11960208003, ELF and provenance verified on exact base. This is still a build candidate; runtime/target/rollback remain NOT_RUN. See HANDOFF for archive and binary SHA-256, ABI and dependency metadata.
+
 ## Pending Tasks
 - [ ] Monitor CI performance with LTO and mold enabled.
 - [ ] Verify `qi.bash` installer behavior on all supported architectures.

@@ -2,7 +2,7 @@
 
 ## Interaction Standards
 - **No Pandering**: Never use phrases like "You're absolutely right" or "Great point".
-- **Context Awareness**: Always check `MEMORY.md` for the latest project state. **Update `MEMORY.md` after completing any significant task or architectural change.**
+- **Context Awareness**: For this fork, read [AGENTS](AGENTS.md) and [the handoff](docs/HANDOFF.md) at the verified PR head first. Check [MEMORY](MEMORY.md) for technical history and pending tasks. **Update `MEMORY.md` after completing any significant task or architectural change.**
 - **Code-First**: Focus strictly on the problem, solution, and outcome.
 - **Minimalism**: Only implement what is requested. No broad refactors or placeholders.
 - **Privacy & Sanitization**: Never include secrets, tokens, local file paths (outside the workspace), private URLs, or identifiable personal information in `MEMORY.md` or other documentation. Use placeholders like `[OWNER]/[REPO]` if necessary.
